@@ -1,0 +1,125 @@
+{
+  "greetings": {
+    "persian": {
+      "triggers": [
+        "سلام",
+        "سالم",
+        "سالام",
+        "سلم",
+        "س",
+        "سلاام",
+        "سلوم"
+      ],
+      "responses": [
+        "سام علیک 😎",
+        "سلام، خوش اومدی! 💗",
+        "علیک سلام 🌸",
+        "سلام، چطوری؟",
+        "سلوممم 🎀",
+        "سلام دادا 😂"
+      ]
+    },
+    "english": {
+      "triggers": [
+        "hello",
+        "hi",
+        "hey",
+        "heyy",
+        "hii",
+        "hru"
+      ],
+      "responses": [
+        "Hi! How can I help you today? 💗",
+        "Hiiiiiii! 🎀",
+        "Hiii! 💕",
+        "Helloo! ✨",
+        "Hello! How can I help you? 🌷",
+        "Hi, what's up! 😎",
+        "Hi hi! 💗"
+      ]
+    }
+  },
+
+  "farewells": {
+    "persian": {
+      "triggers": [
+        "خداحافظ",
+        "فعلا",
+        "بای"
+      ],
+      "responses": [
+        "خداحافظ، مراقب خودت باش 💗",
+        "بای! 🎀",
+        "بایییی 👋",
+        "بای بای، اگه سؤالی داشتی من همین‌جام! 💕"
+      ]
+    },
+    "english": {
+      "triggers": [
+        "goodbye",
+        "Bye",
+        "Bye Bye",
+        "bye",
+        "byee",
+        "cya"
+      ],
+      "responses": [
+        "Bye, take care of yourself! 💗",
+        "Bye, take care! 🎀",
+        "Bye, have a good day! 🌷"
+      ]
+    }
+  },
+
+  "gratitude": {
+    "persian": {
+      "triggers": [
+        "مرسی",
+        "ممنون",
+        "دمت گرم"
+      ],
+      "responses": [
+        "چاکریم 😎",
+        "چاکریم داش 😂",
+        "مخلصیم 🤝",
+        "مخلصیم داش 😎",
+        "ای بابا، نفرمایید! خواهش می‌کنم 💗",
+        "قربانت 🌷"
+      ]
+    },
+    "english": {
+      "triggers": [
+        "thanks",
+        "thank you",
+        "thx",
+        "ty"
+      ],
+      "responses": [
+        "You're welcome! 💗",
+        "NP! 🎀",
+        "Not a problem! ✨",
+        "Don't mention it! 🌷"
+      ]
+    },
+    "turkish": {
+      "triggers": [
+        "چوخ تشکر",
+        "الرین اریماسین",
+        "الر وار",
+        "الرین اغریماسین",
+        "الریوه قربان",
+        "سنه قربان",
+        "Teşekkürler",
+        "Teşekkür ederim",
+        "teşekkürler",
+        "Təşəkkürlər",
+        "Təşəkkür edirəm",
+        "Çox sağ olun",
+        "sağ olun"
+      ],
+      "responses": [
+        "Rica ederim! 💗"
+      ]
+    }
+  }
+}
